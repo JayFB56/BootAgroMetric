@@ -1,0 +1,18 @@
+{
+  "name": "Proyecto ESP32",
+  "version": "1.0.0",
+  "home_assistant_domain": "",
+  "funding_url": "",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "firmware.merged.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
